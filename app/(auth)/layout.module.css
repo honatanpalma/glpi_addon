@@ -1,0 +1,9 @@
+.authLayout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--bg-main);
+  background: radial-gradient(circle at 50% 0%, var(--color-primary-subtle) 0%, var(--bg-main) 70%);
+  padding: 1rem;
+}

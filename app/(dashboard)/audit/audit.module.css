@@ -1,0 +1,474 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 1.75rem;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.headerActions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.primaryBtn {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 0.625rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.secondaryBtn {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.625rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 1.5rem;
+}
+
+.leftCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.metricRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.panel {
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-2xl);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.panelTitle {
+  font-size: 1.125rem;
+  color: var(--text-primary);
+}
+
+.badgeGreen {
+  background-color: var(--color-success-subtle);
+  color: var(--color-success);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.selectedUser {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  background-color: var(--bg-main);
+  padding: 1.25rem;
+  border-radius: var(--radius-lg);
+  margin-bottom: 2rem;
+}
+
+.avatarLarge {
+  width: 56px;
+  height: 56px;
+  background-color: var(--color-primary-subtle);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.userInfo {
+  flex: 1;
+}
+
+.userLabel {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.userName {
+  font-size: 1.125rem;
+  color: var(--text-primary);
+  margin-bottom: 0.125rem;
+}
+
+.userDept {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.changeLink {
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.assetList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.assetRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.assetRow:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.assetIcon {
+  color: var(--text-secondary);
+  background-color: var(--bg-main);
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+}
+
+.assetInfo {
+  flex: 1;
+}
+
+.assetInfo h5 {
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.assetInfo span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.assetFinancials {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+}
+
+.assetFinancials strong {
+  font-size: 1rem;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.depr {
+  font-size: 0.75rem;
+  color: var(--color-danger);
+  font-weight: 600;
+}
+
+.metricLabel {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.metricLarge {
+  font-size: 2rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.statusLine {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.textGreen { color: var(--color-success); }
+.textBlue { color: var(--color-primary); }
+
+/* PDF Browser View */
+
+.previewCol {
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.pdfBrowser {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.pdfBrowserHeader {
+  background-color: #334155;
+  color: white;
+  padding: 0.75rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pdfTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.pdfActions {
+  display: flex;
+  gap: 1rem;
+  color: #94A3B8;
+}
+
+.pdfPage {
+  background-color: white;
+  color: #0F172A;
+  padding: 2.5rem;
+  flex: 1;
+  position: relative;
+}
+
+.watermark {
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  opacity: 0.05;
+  color: var(--color-success);
+}
+
+.docTitle {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.25rem;
+}
+
+.docRef {
+  font-size: 0.75rem;
+  color: #64748B;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.docHeaderInfo {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.docCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.docCol label {
+  font-size: 0.65rem;
+  color: #94A3B8;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.25rem;
+}
+
+.docCol strong {
+  font-size: 0.875rem;
+  margin-bottom: 0.125rem;
+}
+
+.docCol span {
+  font-size: 0.75rem;
+  color: #64748B;
+}
+
+.docTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 3rem;
+}
+
+.docTable th {
+  border-top: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 1rem 0;
+  text-align: left;
+  font-size: 0.65rem;
+  color: #94A3B8;
+  letter-spacing: 0.1em;
+}
+
+.docTable td {
+  padding: 1rem 0;
+  border-bottom: 1px solid #F1F5F9;
+  font-size: 0.875rem;
+}
+
+.docSigs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.sigBox {
+  display: flex;
+  flex-direction: column;
+}
+
+.sigBox label {
+  font-size: 0.65rem;
+  color: #1E293B;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.sigImg {
+  height: 40px;
+  object-fit: contain;
+  object-position: left;
+  margin-bottom: 0.5rem;
+  opacity: 0.8;
+}
+
+.sigBox span {
+  font-size: 0.875rem;
+  font-style: italic;
+  color: #64748B;
+}
+
+.sigLineDashed {
+  height: 40px;
+  border-bottom: 1px dashed #CBD5E1;
+  margin-bottom: 0.5rem;
+}
+
+/* Interactive/Modal Specific Styles */
+.successState {
+  background-color: var(--color-success) !important;
+  color: white !important;
+  border-color: var(--color-success) !important;
+  pointer-events: none;
+}
+
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.inputGroupFull {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inputGroupFull label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.selectFull, .inputFull {
+  width: 100%;
+  padding: 0.875rem 1.25rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+.selectFull:focus, .inputFull:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-subtle);
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.5rem;
+}
+
+.primaryBtnFull {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  transition: background-color var(--transition-fast);
+}
+
+.primaryBtnFull:hover { background-color: var(--color-primary-hover); }
+
+.secondaryBtnFull {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  transition: background-color var(--transition-fast);
+}
+
+.secondaryBtnFull:hover { background-color: var(--bg-surface-hover); }
